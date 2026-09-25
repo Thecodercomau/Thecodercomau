@@ -1,6 +1,6 @@
 ## Hi, I'm Thecodercomau 👋
 
-I’m a developer and learner building practical projects across web development, Python, and problem-solving. My GitHub profile reflects a steady progression from beginner exercises to small functional projects and mini-apps.
+I’m a developer and learner building practical projects across web development, Python, and problem-solving. My GitHub profile reflects a steady progression from beginner exercises to small functional projects and exploration-based learning.
 
 ### What I’ve been working on
 
@@ -44,9 +44,9 @@ I’m continuing to strengthen my understanding of:
 
 ### GitHub snapshot
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Thecodercomau&show_icons=true&theme=dark&hide_border=true)](https://github.com/Thecodercomau)
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Thecodercomau&show_icons=true&theme=dark&hide_border=true&count_private=true)](https://github.com/Thecodercomau)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Thecodercomau&layout=compact&theme=dark&hide_border=true)](https://github.com/Thecodercomau)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Thecodercomau&layout=compact&theme=dark&hide_border=true)](https://github.com/Thecodercomau)
 
 ### Connect
 
