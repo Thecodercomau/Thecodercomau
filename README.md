@@ -1,55 +1,111 @@
-## Hi, I'm Thecodercomau 👋
+## Learning log
 
-I’m a developer and learner building practical projects across web development, Python, and problem-solving. My GitHub profile reflects a steady progression from beginner exercises to small functional projects and exploration-based learning.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thecodercomau"><img src="https://www.gitskins.com/api/section/hero?username=thecodercomau&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170189074%3Fv%3D4" alt="thecodercomau hero visual" /></a>
+</p>
 
-### What I’ve been working on
+**Thecodercomau** · Frontend or full-stack engineer
 
-- Front-end and UI practice with HTML, CSS, and JavaScript
-- Python exercises focused on logic, calculations, file handling, and automation
-- Small personal tools and utilities such as calculators and date-based logic apps
-- Structured lesson-based projects that show continuous learning and improvement
+## Currently learning
 
-### Project themes
+> Building useful things and learning in public.
 
-- Web development practice: numerous lesson repositories demonstrating HTML-based activities and front-end learning
-- Python learning projects: activities covering data handling, calculations, flow control, and logic-based tasks
-- Tools and utilities: projects such as BMI Calculator and date-difference-calculator
-- Experiments and learning builds: GXCloud-OS, Flowchart, and other exploratory repositories
-
-### Featured projects
-
-- BMI-Calculator — a simple health-focused utility built with HTML
-- date-difference-calculator — a Python application for working with dates and differences
-- GXCloud-OS — a JavaScript/web-oriented project demonstrating broader application development learning
-- chess — a logic and game-based project exploring board logic and structure
-- Flowchart — a visual project focused on system and process representation
-- Lesson-based repositories — a large collection of structured exercises showing iterative learning and progression
-
-### Tech stack
+**Learning next**
 
 - Python
-- HTML
-- CSS
 - JavaScript
-- Git / GitHub
+- C#
 
-### Current focus
+👥 **3** followers · **3** following
 
-I’m continuing to strengthen my understanding of:
+## Tools I’m practicing
 
-- responsive web design
-- JavaScript interactivity
-- clean Python logic and problem solving
-- building small but useful real-world tools
+- **Python** · 71%
+- **JavaScript** · 15%
+- **C#** · 3%
+- **HTML** · 3%
+- **CSS** · 3%
+- **Pascal** · 2%
+- **PLpgSQL** · 1%
 
-### GitHub snapshot
+## Projects in progress
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Thecodercomau&show_icons=true&theme=dark&hide_border=true&count_private=true)](https://github.com/Thecodercomau)
+<details>
+<summary><b>ProDAW</b> · Pascal</summary>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Thecodercomau&layout=compact&theme=dark&hide_border=true)](https://github.com/Thecodercomau)
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
 
-### Connect
+[View repository](https://github.com/Thecodercomau/ProDAW)
+</details>
 
-- GitHub: [Thecodercomau](https://github.com/Thecodercomau)
+<details>
+<summary><b>Module-16-After-Class-Project-6</b> · Java</summary>
 
-Thanks for visiting my profile — I’m always learning and building.
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Thecodercomau/Module-16-After-Class-Project-6)
+</details>
+
+<details>
+<summary><b>M16L6A1</b> · Java</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Thecodercomau/M16L6A1)
+</details>
+
+<details>
+<summary><b>Module-16-After-Class-Project-5</b> · Java</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Thecodercomau/Module-16-After-Class-Project-5)
+</details>
+
+<details>
+<summary><b>M16L5A2</b> · Java</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Thecodercomau/M16L5A2)
+</details>
+
+<details>
+<summary><b>M16L5A1</b> · Java</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Thecodercomau/M16L5A1)
+</details>
+
+## Progress so far
+
+- **Current streak:** 1 days
+- **Longest streak:** 6 days
+- **Active days:** 48 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=thecodercomau&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170189074%3Fv%3D4" alt="thecodercomau stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=thecodercomau&theme=neon" alt="thecodercomau contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=thecodercomau&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170189074%3Fv%3D4" alt="thecodercomau social visual" />
+</p>
+
+<a href="https://github.com/thecodercomau">GitHub</a>
+
+<p align="center"><sub>Thecodercomau · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thecodercomau">GitSkins</a></sub></p>
